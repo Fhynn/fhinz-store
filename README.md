@@ -1,4 +1,4 @@
-# 🛒 Fhinz Store - Aplikasi Web Toko Online Sederhana
+# Fhinz Store — PHP Shop
 
 ## 🧾 Deskripsi Umum
 Fhinz Store adalah sebuah aplikasi web berbasis PHP yang dirancang dan dikembangkan sebagai bagian dari tugas akhir Ujian Akhir Semester (UAS) mata kuliah *Pemrograman Web* di Program Studi Teknik Informatika. Aplikasi ini berfungsi sebagai platform toko online sederhana yang memudahkan pengguna untuk menelusuri berbagai produk, melihat detail produk, menambahkannya ke keranjang belanja, melakukan proses checkout, serta mengecek status pesanan secara real-time.
